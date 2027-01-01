@@ -146,6 +146,7 @@ Happy Coding! 🚀
 | [0004-median-of-two-sorted-arrays](https://github.com/RehanManyar/Leetcode-Solutions/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0035-search-insert-position](https://github.com/RehanManyar/Leetcode-Solutions/tree/main/0035-search-insert-position/) | Easy |
 | [0268-missing-number](https://github.com/RehanManyar/Leetcode-Solutions/tree/main/0268-missing-number/) | Easy |
+| [0278-first-bad-version](https://github.com/RehanManyar/Leetcode-Solutions/tree/main/0278-first-bad-version/) | Easy |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/RehanManyar/Leetcode-Solutions/tree/main/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
 ## String
 | Problem Name | Difficulty |
@@ -206,4 +207,8 @@ Happy Coding! 🚀
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/RehanManyar/Leetcode-Solutions/tree/main/0042-trapping-rain-water/) | Hard |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/RehanManyar/Leetcode-Solutions/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
