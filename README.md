@@ -73,6 +73,7 @@ Happy Coding! 🚀
 | [0217-contains-duplicate](https://github.com/RehanManyar/Leetcode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/RehanManyar/Leetcode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [1386-cinema-seat-allocation](https://github.com/RehanManyar/Leetcode-Solutions/tree/main/1386-cinema-seat-allocation/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/RehanManyar/Leetcode-Solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/RehanManyar/Leetcode-Solutions/tree/main/3471-find-the-largest-almost-missing-integer/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -152,6 +153,7 @@ Happy Coding! 🚀
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/RehanManyar/Leetcode-Solutions/tree/main/0014-longest-common-prefix/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/RehanManyar/Leetcode-Solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1927-sum-game](https://github.com/RehanManyar/Leetcode-Solutions/tree/main/1927-sum-game/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
